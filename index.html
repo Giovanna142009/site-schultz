@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!--Gioanna Schultz-->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Brooklyn Nine-Nine</title>
+
+  <!-- Fonts & Bootstrap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Estilos do projeto -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <body style="background-color: #044251; color: #fefafa;"> <!-- Cor de fundo vinho no body -->
+    <header class="p-5" style="background-color: #ffffff;">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="liri.jpeg" class="nav-img" loading="lazy">
+            <ul class="nav mt-5">
+               <ul class="nav mt-5">
+    <li class="nav-item">
+        <a class="nav-link" href="#inicio" style="color: #0448b6;">Início</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#galeria" style="color: #0448b6;">Galeria</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#contato" style="color: #0448b6;">Contato</a>
+    </li>
+</ul>
+
+      <!-- Acessibilidade -->
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" class="btn btn-primary fw-bold">Acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade">
+          <button id="aumentar-fonte" class="btn btn-primary fw-bold">A +</button>
+          <button id="diminuir-fonte" class="btn btn-primary fw-bold">A -</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+
+    <!-- HERO -->
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex flex-column flex-lg-row justify-content-between align-items-center gap-4">
+        <div class="esquerda-conteudo text-center text-lg-start">
+          <h1 class="display-5 text-white fw-bold mb-3">Boas‑vindas</h1>
+          <p class="lead text-white-50 mb-4">Tudo sobre Brooklyn Nine-Nine em um só lugar.</p>
+          <a href="#sobre" class="btn btn-primary btn-lg fw-semibold">Quero conhecer!</a>
+        </div>
+
+        <!-- IMAGEM MAIOR (corrigida) – usei o mesmo arquivo que você já tem -->
+        <img
+          src="b99.jpeg"
+          alt="Capa da serie"
+          title="Brooklyn 99"
+          class="img-fluid img-inicio"
+          width="700" height="430"
+          loading="lazy">
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="my-5 pt-5">
+      <div class="d-flex flex-column flex-lg-row align-items-center gap-5">
+        <div class="col-lg-4 d-flex justify-content-center">
+          <img
+            src="gi99.jpeg"
+            class="rounded-circle shadow-sm"
+            alt="Retrato de Brooklyn 99"
+            width="273" height="273"
+            loading="lazy">
+        </div>
+        <div class="col-lg-7">
+          <h2 class="mb-3"> O que é brooklyn 99?</h2>
+          <p class="p-2">
+            È uma serie de comédia policial que segue as aventuras de um grupo de detetives e policiais do 99º Distrito de Polícia de Brooklyn.
+            A série mistura humor absurdo com cenas de investigação policial, equilibrando bem os momentos de ação e os de comédia. Ao longo de suas oito temporadas, Brooklyn Nine-Nine ganhou popularidade por sua representação de personagens diversos e pela maneira como lida com temas diversos, como de amizade, aceitação e crescimento pessoal, tudo isso dentro do ambiente peculiar de uma delegacia de polícia
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="my-5">
+      <h2 class="text-center pt-3">Galeria</h2>
+      <div class="container p-3 mt-3 fundo-galeria rounded-4">
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <img src="todos.jpeg"
+                 class="img-fluid rounded-4 shadow-sm" alt="Imagem da galeria 1" loading="lazy">
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <img src="os dois.jpeg"
+                 class="img-fluid rounded-4 shadow-sm" alt="Imagem da galeria 2" loading="lazy">
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <img src="amor .jpeg"
+                 class="img-fluid rounded-4 shadow-sm" alt="Imagem da galeria 3" loading="lazy">
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <img src="mulheres .jpeg"
+                 class="img-fluid rounded-4 shadow-sm" alt="Imagem da galeria 4" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="my-5">
+      <div class="container p-4 d-flex justify-content-center">
+        <div class="col-lg-10 rounded-5 formulario shadow-sm">
+          <h2 class="mb-3">Entre em contato</h2>
+          <form>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3" placeholder="Digite seu nome completo">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3" placeholder="Digite seu email">
+            </div>
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4" rows="4" placeholder="Escreva sua mensagem"></textarea>
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center p-4 fst-italic">
+    <p class="mb-2">Acesse nossas redes:</p>
+    <div class="fs-4 mb-3">
+      <i class="https://www.instagram.com/lorenapietra._.sz?igsh=MW5iZDZvN3U0dWljeg%3D%3D&utm_source=qr"></i>
+    <p class="m-0">Desenvolvido por Giovanna Schultz.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+]
